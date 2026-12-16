@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Changed
+
+- VOC-035 points, as information only, to the open data page of the integrations specification (INT-093), which shows how to describe a release of a scheme as a DCAT dataset. The rule itself does not change.
+
 ## [0.1.0] - 2026-11-05
 
 ### Added
