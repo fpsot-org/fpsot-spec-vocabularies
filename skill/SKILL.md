@@ -45,7 +45,7 @@ The spec text in `spec/` wins on any difference. Each line cites its requirement
 - The meaning of a concept must not change. A new meaning must be a new concept (VOC-032).
 - Systems must accept and show deprecated codes in stored data, must not offer them for new data, and should offer the replacement (VOC-033).
 - Each change must add a `skos:changeNote` in both languages, starting with the date and version, and set `dct:modified` (VOC-034).
-- Each release must have a SemVer number in `owl:versionInfo` and a date in `dct:modified`. A scheme should never need a major release, and a major release still must not break VOC-004, VOC-007 or VOC-030 (VOC-035).
+- Each release must have a SemVer number in `owl:versionInfo` and a date in `dct:modified`. A scheme should never need a major release, and a major release still must not break VOC-004, VOC-007 or VOC-030 (VOC-035). The integrations open-data page (INT-093) shows, informatively, how to describe a scheme release as a DCAT dataset.
 - Each release must stay available at `<scheme URI>/versions/<version>`. The scheme URI must serve the latest (VOC-036).
 - The scheme must say whether minor releases add concepts. Enum checks apply when writing new data. Data read from others must be accepted and kept, even with codes unknown to the enum, unless the enum is first regenerated from the current release. Systems should read the current release for the label of a new code (VOC-037).
 

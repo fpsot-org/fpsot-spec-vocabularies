@@ -52,6 +52,10 @@ A minor release can add concepts and mappings, deprecate concepts or change the 
 A scheme SHOULD never need a major release, since no rule here lets a release remove anything.
 A major release still MUST NOT break VOC-004, VOC-007 or VOC-030.
 
+The {abbr-fpsot-first} integrations specification shows how to describe a release of a scheme as a dataset.
+INT-093 sets that mapping on its link:https://fpsot.org/integrations/open-data/[open data page].
+That page is informative here, and adds no duty to this rule.
+
 [[VOC-036]]
 *VOC-036.* The files of each release MUST stay available at the scheme {abbr-uri}, then `/versions/`, then the version number.
 The scheme {abbr-uri} itself MUST serve the latest release.
@@ -82,4 +86,5 @@ Most lists grow, and only a closed list, such as yes, no and unknown, can promis
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-05 |First version.
+|0.1.1 |2026-12-16 |Points to the integrations description of a scheme release as a dataset (VOC-035).
 |===

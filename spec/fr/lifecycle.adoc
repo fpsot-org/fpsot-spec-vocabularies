@@ -52,6 +52,10 @@ Une version mineure peut ajouter des concepts et des correspondances, déconseil
 Un schéma NE DEVRAIT jamais avoir besoin d’une version majeure, puisque aucune règle ici ne permet de rien retirer.
 Une version majeure NE DOIT quand même PAS enfreindre VOC-004, VOC-007 ni VOC-030.
 
+La spécification de la {abbr-fpsot-first} sur les intégrations montre comment décrire une version d’un schéma comme jeu de données.
+INT-093 fixe cette correspondance sur sa link:https://fpsot.org/fr/integrations/open-data/[page sur les données ouvertes].
+Cette page est informative ici et n’ajoute aucune obligation à cette règle.
+
 [[VOC-036]]
 *VOC-036.* Les fichiers de chaque version DOIVENT rester accessibles à l’{abbr-uri} du schéma, suivie de `/versions/`, puis du numéro.
 L’{abbr-uri} du schéma elle-même DOIT servir la dernière version.
@@ -82,4 +86,5 @@ La plupart des listes s’allongent, et seule une liste fermée, comme oui, non 
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-05 |Première version.
+|0.1.1 |2026-12-16 |Renvoie à la description d’une version de schéma comme jeu de données, dans la spécification sur les intégrations (VOC-035).
 |===
