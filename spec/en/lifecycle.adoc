@@ -86,5 +86,5 @@ Most lists grow, and only a closed list, such as yes, no and unknown, can promis
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-05 |First version.
-|0.1.1 |Unreleased |Points to the integrations description of a scheme release as a dataset (VOC-035).
+|0.1.1 |2026-12-16 |Points to the integrations description of a scheme release as a dataset (VOC-035).
 |===

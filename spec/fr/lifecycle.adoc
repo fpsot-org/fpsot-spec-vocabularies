@@ -86,5 +86,5 @@ La plupart des listes s’allongent, et seule une liste fermée, comme oui, non 
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-05 |Première version.
-|0.1.1 |Non publiée |Renvoie à la description d’une version de schéma comme jeu de données, dans la spécification sur les intégrations (VOC-035).
+|0.1.1 |2026-12-16 |Renvoie à la description d’une version de schéma comme jeu de données, dans la spécification sur les intégrations (VOC-035).
 |===

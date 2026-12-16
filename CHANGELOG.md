@@ -6,6 +6,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-16
+
 ### Changed
 
 - VOC-035 points, as information only, to the open data page of the integrations specification (INT-093), which shows how to describe a release of a scheme as a DCAT dataset. The rule itself does not change.
@@ -25,5 +27,6 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data with an international baseline, Canada and Québec rows.
 - A how-to guide, the agent skill, `llms.txt` and a book per language.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-vocabularies/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-vocabularies/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/fpsot-org/fpsot-spec-vocabularies/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-vocabularies/releases/tag/v0.1.0
